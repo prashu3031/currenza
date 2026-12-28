@@ -3,6 +3,6 @@
     <item
         android:width="66dp"
         android:height="66dp"
-        android:drawable="@drawable/ic_rupeepulse_icon_1797008111975"
+        android:drawable="@drawable/currenza_icon_fg_1798490581366"
         android:gravity="center" />
 </layer-list>

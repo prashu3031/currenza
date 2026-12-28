@@ -29,7 +29,7 @@ object CsvExporter {
     fun shareCsvText(context: Context, pair: CurrencyPair, csvContent: String) {
         val sendIntent = Intent(Intent.ACTION_SEND).apply {
             type = "text/csv"
-            putExtra(Intent.EXTRA_SUBJECT, "RupeePulse ${pair.slashLabel} Historical Rates")
+            putExtra(Intent.EXTRA_SUBJECT, "Currenza ${pair.slashLabel} Historical Rates")
             putExtra(Intent.EXTRA_TEXT, csvContent)
         }
         val chooser = Intent.createChooser(sendIntent, "Export ${pair.slashLabel} History CSV")

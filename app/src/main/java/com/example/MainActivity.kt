@@ -222,7 +222,7 @@ fun RupeePulseApp(
                     "Confirm on your launcher prompt to add the ${sizeOption.label} widget!"
                 )
                 PinWidgetResult.NotSupported -> snackbarHostState.showSnackbar(
-                    "Long-press your home screen → Widgets → RupeePulse (${sizeOption.label}) to add it."
+                    "Long-press your home screen → Widgets → Currenza (${sizeOption.label}) to add it."
                 )
             }
         }

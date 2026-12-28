@@ -117,7 +117,7 @@ fun ThemeStudioContent(
                     color = tokens.textPrimary,
                 )
                 Text(
-                    text = "Personalize the way you experience RupeePulse.",
+                    text = "Personalize the way you experience Currenza.",
                     style = MaterialTheme.typography.bodySmall,
                     color = tokens.textSecondary,
                 )

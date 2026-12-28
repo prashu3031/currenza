@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "RupeePulse"
+rootProject.name = "Currenza"
 
 include(":app")

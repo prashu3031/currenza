@@ -1,5 +1,5 @@
 {
-  "name": "RupeePulse",
+  "name": "Currenza",
   "description": "Global multi-currency FX intelligence tracker with live and reference rates, cross-rate engine, remittance calculator, analytics, alerts, offline history, and 3D liquid glass widgets.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]

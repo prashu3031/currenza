@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">RupeePulse</string>
+    <string name="app_name">Currenza</string>
     <string name="app_tagline">Global Currency Intelligence</string>
     <string name="nav_live">Live</string>
     <string name="nav_convert">Convert</string>
@@ -19,9 +19,9 @@
     <string name="widget_description">Wide 4×2 multi-currency tracker with rate, daily change, and trend chart</string>
     <string name="widget_compact_description">Compact 2×2 multi-currency widget with rate and intraday live chart</string>
     <string name="widget_mini_description">Mini 2×1 multi-currency ticker showing rate and change with no chart</string>
-    <string name="widget_wide_label">RupeePulse Chart (4×2)</string>
-    <string name="widget_compact_label">RupeePulse Live (2×2)</string>
-    <string name="widget_mini_label">RupeePulse Mini (2×1)</string>
+    <string name="widget_wide_label">Currenza Chart (4×2)</string>
+    <string name="widget_compact_label">Currenza Live (2×2)</string>
+    <string name="widget_mini_label">Currenza Mini (2×1)</string>
     <string name="widget_title">FX Live</string>
     <string name="widget_refresh_desc">Refresh exchange rate</string>
     <string name="widget_add_cta">Add to Home Screen</string>
@@ -31,7 +31,7 @@
     <string name="chart_momentum_title">Daily Momentum</string>
     <string name="chart_momentum_subtitle">Session-over-session change for selected pair</string>
     <string name="chart_trend_title">Trend &amp; Moving Averages</string>
-    <string name="chart_trend_subtitle">7-Day vs 30-Day SMA &amp; 1Y range position</string>
+    <string name="chart_trend_subtitle">7-Day vs 30-Day SMA · 1Y–5Y window</string>
     <string name="quick_convert_title">Quick Convert</string>
     <string name="converter_title">Currency Converter</string>
     <string name="converter_fee_title">Markup &amp; Transfer Fees</string>
