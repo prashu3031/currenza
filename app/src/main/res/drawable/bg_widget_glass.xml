@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Subtle shadow halo for legibility over bright wallpapers -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#2606121C" />
+            <corners android:radius="26dp" />
+        </shape>
+    </item>
+    <!-- Ultra-clear 3D crystal glass body -->
+    <item android:bottom="2dp" android:right="1dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="315"
+                android:startColor="#48FFFFFF"
+                android:centerColor="#24A8D8F0"
+                android:endColor="#36142838"
+                android:type="linear" />
+            <corners android:radius="25dp" />
+            <stroke
+                android:width="1.5dp"
+                android:color="#D9FFFFFF" />
+        </shape>
+    </item>
+    <!-- Crisp upper crystal reflection -->
+    <item android:top="1dp" android:left="2dp" android:right="2dp" android:bottom="28dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#60FFFFFF"
+                android:centerColor="#1CFFFFFF"
+                android:endColor="#00FFFFFF"
+                android:type="linear" />
+            <corners android:radius="24dp" />
+        </shape>
+    </item>
+</layer-list>

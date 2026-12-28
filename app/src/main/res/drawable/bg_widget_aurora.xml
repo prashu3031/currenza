@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Subtle outer ambient shadow rim -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#33040B12" />
+            <corners android:radius="26dp" />
+        </shape>
+    </item>
+    <!-- Main 3D Aurora Liquid Glass body -->
+    <item android:bottom="2dp" android:right="1dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="315"
+                android:startColor="#CC132D36"
+                android:centerColor="#BA0F1F2D"
+                android:endColor="#CC1B1F3A"
+                android:type="linear" />
+            <corners android:radius="25dp" />
+            <stroke
+                android:width="1.4dp"
+                android:color="#A863F5D5" />
+        </shape>
+    </item>
+    <!-- Top curved specular refraction highlight -->
+    <item android:top="1dp" android:left="2dp" android:right="2dp" android:bottom="26dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#48FFFFFF"
+                android:centerColor="#168CF8E5"
+                android:endColor="#00FFFFFF"
+                android:type="linear" />
+            <corners android:radius="24dp" />
+        </shape>
+    </item>
+</layer-list>
